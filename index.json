@@ -114,8 +114,8 @@
         "zh": "NebulaGraph"
       },
       "description": {
-        "en": "Read-only MCP for YueShu 5.3 / NebulaGraph 5.x, not the open-source 3.x line. Its portable Python runtime is prepared automatically on first use - no separate Python or runtime installation. Configure connections under Settings -> NebulaGraph.",
-        "zh": "用于悦数图数据库 5.3（NebulaGraph 5.x）的只读 MCP，不支持开源 3.x。首次使用自动准备便携 Python 运行时，无需另装 Python 或运行时；在设置 -> NebulaGraph 配置连接。"
+        "en": "MCP for YueShu 5.3 / NebulaGraph 5.x (not open-source 3.x). Connections are read-only by default, with optional DML and DDL per connection. Configure access in Settings → NebulaGraph.",
+        "zh": "用于悦数图数据库 5.3（NebulaGraph 5.x）的 MCP，不支持开源 3.x。每个连接默认只读，可单独允许 DML 和 DDL。在设置 → NebulaGraph 配置连接和权限。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cmVjdCB4PSIzIiB5PSIzIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI4IiBmaWxsPSIjMTY0QzQ4Ii8+CiAgPHBhdGggZD0ibTExIDIxIDctMTAgOCAxMi0xNS0yWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTVFMkNDIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTEiIHI9IjIuOSIgZmlsbD0iI0UxRkNGMiIvPgogIDxjaXJjbGUgY3g9IjExIiBjeT0iMjEiIHI9IjIuOSIgZmlsbD0iI0UxRkNGMiIvPgogIDxjaXJjbGUgY3g9IjI2IiBjeT0iMjMiIHI9IjIuOSIgZmlsbD0iI0UxRkNGMiIvPgo8L3N2Zz4K",
       "author": "MuYiYong",
@@ -134,6 +134,19 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.12",
+          "publishTimestamp": 1796011436,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/MuYiYong/nebula-mcp",
+            "commit": "970a0890f5e97b82cc2d7fbfb6400ff37c9b12b3",
+            "path": "plugins/nebula-dsh"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.5"
+          }
+        },
         {
           "version": "0.1.11",
           "publishTimestamp": 1795607392,
