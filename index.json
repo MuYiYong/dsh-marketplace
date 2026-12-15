@@ -94,6 +94,18 @@
       },
       "versions": [
         {
+          "version": "0.3.0",
+          "publishTimestamp": 1797336513,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/MuYiYong/dsh-remote-codex-agent",
+            "commit": "e8acf95ba0a37a0d511e3f56ea0d1818965ad88e"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
+        {
           "version": "0.2.0",
           "publishTimestamp": 1795588827,
           "source": {
@@ -134,6 +146,19 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.1.13",
+          "publishTimestamp": 1797336513,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/MuYiYong/nebula-mcp",
+            "commit": "deff3747acf63299b4cfd88124fa22e5bac1d8f8",
+            "path": "plugins/nebula-dsh"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
         {
           "version": "0.1.12",
           "publishTimestamp": 1796011436,
