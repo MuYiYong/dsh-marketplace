@@ -183,6 +183,19 @@
       },
       "versions": [
         {
+          "version": "0.1.14",
+          "publishTimestamp": 1797405621,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/MuYiYong/nebula-mcp",
+            "commit": "bb6c228f9b8b0ece50e5d293cf15e99cbd62b465",
+            "path": "plugins/nebula-dsh"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
+        {
           "version": "0.1.13",
           "publishTimestamp": 1797336513,
           "source": {
