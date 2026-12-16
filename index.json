@@ -94,6 +94,18 @@
       },
       "versions": [
         {
+          "version": "0.3.2",
+          "publishTimestamp": 1797386909,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/MuYiYong/dsh-remote-codex-agent",
+            "commit": "b207e5d52c633112ac29102a07ed37228cdf8c5e"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
+        {
           "version": "0.3.1",
           "publishTimestamp": 1797337609,
           "source": {
